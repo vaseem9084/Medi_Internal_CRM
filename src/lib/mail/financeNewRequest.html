@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>New Purchase Request</title>
+</head>
+<body style="font-family: Arial; background:#f5f7f6; padding:20px;">
+  <div style="max-width:600px; margin:auto; background:#fff; padding:20px; border-radius:6px;">
+
+    <h2 style="color:#2f7a5b;">New Purchase Request Submitted</h2>
+
+    <p><strong>Requester:</strong> {{NAME}}</p>
+    <p><strong>Team:</strong> {{TEAM}}</p>
+    <p><strong>Purchase Type:</strong> {{TYPE}}</p>
+    <p><strong>Urgency:</strong> {{URGENCY}}</p>
+
+    <div style="margin-top:20px;">
+      <a href="{{VIEW_LINK}}" 
+         style="padding:10px 15px; background:#2f7a5b; color:#fff; text-decoration:none; border-radius:4px;">
+        Review Request
+      </a>
+    </div>
+
+    <p style="font-size:12px; color:#777; margin-top:20px;">
+      This is an automated message for the Finance team.
+    </p>
+  </div>
+</body>
+</html>
